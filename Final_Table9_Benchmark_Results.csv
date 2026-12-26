@@ -1,0 +1,7 @@
+Model,ROUGE-1,ROUGE-2,ROUGE-L,Compression_Efficiency
+BART (Baseline 1),33.51,14.57,24.01,Standard
+T5-Base (Baseline 2),33.79,15.32,24.67,Standard
+MARL-MDS Base (Un-tuned),34.29,11.63,20.83,High (12 sents)
+MARL-MDS Tuned (Proposed),43.08,19.19,28.09,Balanced (25 sents)
+PRIMERA (Baseline 3),44.76,20.95,28.36,Full Context
+LED-Base (Baseline 4),47.58,22.16,30.09,Full Context
